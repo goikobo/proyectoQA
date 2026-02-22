@@ -1,0 +1,86 @@
+[
+    {
+        "url": "https://www.qa.goiko.es",
+        "entorno": "qa",
+        "pais": "es",
+        "fSitemap": "sitemap-es.xml"
+    },
+    {
+        "url": "https://www.qa.goiko.nl",
+        "entorno": "qa",
+        "pais": "nl",
+        "fSitemap": "sitemap-nl.xml"
+    },
+    {
+        "url": "https://www.qa.goiko.pt",
+        "entorno": "qa",
+        "pais": "pt",
+        "fSitemap": "sitemap-pt.xml"
+    },
+    {
+        "url": "https://www.qa.goiko.de",
+        "entorno": "qa",
+        "pais": "de",
+        "fSitemap": "sitemap-de.xml"
+    },
+    {
+        "url": "https://www.qa.goiko.mx",
+        "entorno": "qa",
+        "pais": "mx",
+        "fSitemap": "sitemap-mx.xml"
+    },
+    {
+        "url": "https://www.dev.cdt.santander.com.co",
+        "entorno": "dev",
+        "pais": "co",
+        "fSitemap": "sitemap-co.xml"
+    },
+    {
+        "url": "https://www.qa.wp.goikopay.com",
+        "entorno": "qa",
+        "pais": "obp",
+        "fSitemap": "sitemap-obp.xml"
+    },
+    {
+        "url": "https://www.stg.goiko.es",
+        "entorno": "stg",
+        "pais": "es",
+        "fSitemap": "sitemap-es.xml"
+    },
+    {
+        "url": "https://www.stg.goiko.nl",
+        "entorno": "stg",
+        "pais": "nl",
+        "fSitemap": "sitemap-nl.xml"
+    },
+    {
+        "url": "https://www.stg.goiko.pt",
+        "entorno": "stg",
+        "pais": "pt",
+        "fSitemap": "sitemap-pt.xml"
+    },
+    {
+        "url": "https://www.stg.goiko.de",
+        "entorno": "stg",
+        "pais": "de",
+        "fSitemap": "sitemap-de.xml"
+    },
+    {
+        "url": "https://www.stg.goiko.mx",
+        "entorno": "stg",
+        "pais": "mx",
+        "fSitemap": "sitemap-mx.xml"
+    },
+    {
+        "url": "https://www.stg.cdt.santander.com.co",
+        "entorno": "stg",
+        "pais": "co",
+        "fSitemap": "sitemap-co.xml"
+    },
+    {
+        "url": "https://www.stg.wp.goikopay.com",
+        "entorno": "stg",
+        "pais": "obp",
+        "fSitemap": "sitemap-obp.xml"
+    }
+]
